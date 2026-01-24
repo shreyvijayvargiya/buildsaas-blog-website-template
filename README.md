@@ -6,6 +6,5 @@
 - View analysis
 
 
-Demo: [https://github.com/shreyvijayvargiya/buildsaas-blog-website-template/new/main?filename=README.md](https://github.com/shreyvijayvargiya/buildsaas-blog-website-template/new/main?filename=README.md)
-
+Demo: [https://buildsaas-s18e-ezn074f1g-shrey-vijayvargiyas-projects.vercel.app/](https://buildsaas-s18e-ezn074f1g-shrey-vijayvargiyas-projects.vercel.app/)
 Built using [Buildsaas](https://www.buildsaas.dev)
